@@ -1,14 +1,8 @@
 # Team Introduction
-Hi, My name is Huijie Fan and major in Master of Interaction Design. As for my personal skills, I’m familiar with research methods, UX design and I once did an internship about interface design in Mindray Company to further my professional. However, I’m a bit fear of public speaking in English, so I hope I will improve my English listening and practice my presentation skills in this semester. For the team project, I hope the final product will really encourage our target audience to become physical active and keep taking daily exercise. 
-
-My name is Qi Shao and I studied Bachelor of Information Technology for 2 years. I have used Unity to design an application prototype which was deployed on android smartphone last year. From that I know how to evaluate both the prototype and the concept by testing. Three years ago, I designed a special workbench to own a national patent in China. I am confident on designing and building but I am bad at coding and language skills. For this project, I want to improve my ability of connecting the researching and designing. Building and testing to generate a concept to serve the target user-group. 
-
-I’m Yuchi Zhang, a Human-Computer-Interaction student. Based on the knowledge I learned from DECO courses, I’m familiar with the process of  user centred design and have experience on developing  public installations. Last semester I participated in building an interactive public installation that was exhibited and welcomed by our target audience. By now I have not acquired experience and knowledge on social mobile computing, I hope I could propose and showcase a mature solution to physically inactive people and help them to develop a healthy lifestyle.
-
-My name is Yiwei Guo. I have a background in information technology and now I major in Interaction Design at the UQ.  I had some experiences with UX design and an internship as an interaction designer in China for one month this year. Also, I have some knowledge of version design and familiar with AI and PS.  I am not good in English. Presentation and documentation sometimes can be a challenge for me. But I want to practice more in speaking and writing this semester. Besides this, I also want to improve my ability in research and design in this project.
+![Imgur](https://i.imgur.com/Lvw4X1j.png)
 
 # Introduction
-Physical inactivity, or lack of moderate to vigorous intensity activity, are quietly persecuting people’s health. Nowadays, with more sedentary jobs being offered to the public that require people to work at the desk, individual’s health has become a commonly attentioned concern and further intervention on encouraging physical activities is recommended. By researching on the amount of everyday physical activity people need to carry out in order to eliminate the risk of being sedentary and what would potentially trigger them to do so spontaneously, team members of Untitled propose to encourage people to walk more and apply their hobbies as catalyst to get them out of sedentary lifestyle. By the end of the semester, we want to showcase a solution that could keep our target audience physically active and develop the habit of walking a certain amount of time in moderate intensity on a daily basis. 
+Physical inactivity, or lack of moderate to vigorous intensity activity, are quietly persecuting people’s health. Nowadays, with more sedentary jobs being offered to the public that requires people to work at the desk, an individual’s health has become a common attention concern and further intervention on encouraging physical activities is recommended. By researching on the amount of everyday physical activity people need to carry out in order to eliminate the risk of being sedentary and what would potentially trigger them to do so spontaneously, team members of Untitled propose to encourage people to walk more and apply their hobbies as a catalyst to get them out of the sedentary lifestyle. By the end of the semester, we want to showcase a solution that could keep our target audience physically active and develop the habit of walking a certain amount of time in moderate intensity on a daily basis. 
 
 # Domain Space
 ## The Problem Space
@@ -28,13 +22,12 @@ We have to admit that it is impossible for people to give up their mobile phone 
 4. Prompting users to put something into the product or service such as time, efforts. 
 For our project, we will utilize this model to design a habit-forming product, helping users insist on taking daily exercise.
 tupiantupian
+![Imgur](https://i.imgur.com/tnKKpUi.png)
 # Design Opportunity
 Our initial concept is called Cloud Dog where users can raise a dog on their mobile phone. One inspiration for this concept is based on the research which has found that older adults who have a dog walk more than those who do not[11]. We feel this would be a trigger to motivate people to get out of the sedentary lifestyle. The intended users would be those physically inactive young adults spending plenty of time on their mobile phone, but considering time and resources limitation, we narrow down the target audience and just focus on sedentary office workers who have a full-time job and are busy with their work. The time they spent on light or moderate physical activities is typically kept at a low level[12]. According to a study conducted by BMC Public Health, sitting made up 76% of their time on a work day and light physical activity (e.g. a gentle walking) only made up 20%. The study clearly indicated that sedentary exposure negatively contributes to office workers’ health status and could potentially cause chronic diseases, where further intervention in encouraging them to be physically active is suggested. 
 
 Since our project is to design a habit-forming mobile application, we also have conducted a case study to figure out how to help people crowd out the old habit with a new behavior. One successful example is Forest(see Fig.2), which helps people temporarily put down their phone and focus on more important thing in the real life. When the user wants to focus, they can plant a seed in Forest. As time goes by, this seed will gradually grow into a tree. The harder they work, the lusher their forest become. If they leave the app, the tree would die. This application provides us with a direction of interaction methods between the user and cloud dog for our own project.
-
-tupiantupian
-
+![Imgur](https://i.imgur.com/zOei09Q.png)
 Two features of our application would be gamification and use AR technology. After signing in the system, the user will see a lovely dog in the house and they need to walk the dog for at least 60 mins per day. To eliminate the risk of several diseases and death that is related to being sedentary, it is recommended for sedentary office workers to carry out 60-75 min moderate physical activity (e.g. brisk walking) per day [13]. Once the user achieves the daily goal, their dog’s mood value will increase otherwise the dog would feel upset. The app will also record users’ walking steps which can be transferred into virtual money and the user can use it to purchase some items in the store, such as dog food, dog tools, and even another dog breed. In order to increase the user’s participation, there will be a community where the user can invite their friends to join in. If one meets their friends, his or her dog can also play with others'. 
  
 In terms of methodology, we will conduct interviews to sedentary office workers toward several aspects including their current understanding of sedentary lifestyle and their thoughts on third-party intervention or encouragement on this. We will also distribute questionnaires for collecting quantitative data and acquire feedback and information on a broader basis.
@@ -50,9 +43,8 @@ In Iteration & Evaluation, we should have a fully functional prototype and have 
 
 In the last part, we will design the conference poster and prepare for the demonstration.
 A detailed milestone is shown in the following chart.
+![Imgur](https://i.imgur.com/0ldlSwQ.png)
 
-tabletabletable
-\
 # Score Analysis
 ## Strengths:
 ### About the team:
@@ -71,8 +63,7 @@ It’s hard to have a suitable time management in the team, each member's timeta
 Although we have done researches to prove our concept is feasible, seeking for the initial users to test this application is still an issue. The success of ‘Pokemon Go’ was based on the long-term development of the brand. It’s challenging to see if our concept is useful or not because habit-forming products needs a long-term observation. Daily walking requires people to insist on exercising outdoor, while the ongoing results are difficult to record. Testing the functions and user experience in a limited time period needs our comprehensive plans.
 
 ## Options:
-table table table
-
+![Imgur](https://i.imgur.com/zuqLdmQ.png)
 We can choose MarvelApp to build the first interface mockup design, and then test it. After the evaluation and changes, we will use Unity to build the prototype which based on functions, and keep testing. More and more research is not useful to figure out how the target users really attitude. We choose to interview the target users to set up our roles of the application. For example, the length of time of walking which affect the different status of users’ dogs. 
 
 ## Responses:
@@ -87,33 +78,19 @@ Regulations:
 It seems that interacting with a lovely dog would be interesting and more likely to motivate users to walk outside, but one potential risk is that there are many existing health apps which have already attracted a large number of users. It would be not too difficult for our competitors to add a similar function in their own apps. 
 
 # Reference
-[1]"Physical Inactivity in the United States - The State of Obesity", Stateofobesity.org, 2018. [Online]. Available: https://stateofobesity.org/physical-inactivity/. [Accessed: 27- Aug- 2018].
-
-[2]"Annual Report 2017", Bhf.org.uk, 2018. [Online]. Available: https://www.bhf.org.uk/informationsupport/publications/policy-documents/annual-report-2017. [Accessed: 27- Aug- 2018]. 
-
-[3]"Australia's health 2018, Chapter highlights - Australian Institute of Health and Welfare", Australian Institute of Health and Welfare, 2018. [Online]. Available: https://www.aihw.gov.au/reports/australias-health/australias-health-2018/contents/chapter-highlights. [Accessed: 26- Aug- 2018].
-
-[4]"How Much Time Do People Spend on Their Mobile Phones in 2017?", Hacker Noon, 2018. [Online]. Available: https://hackernoon.com/how-much-time-do-people-spend-on-their-mobile-phones-in-2017-e5f90a0b10a6. [Accessed: 29- Aug- 2018].
-
-[5]"Australians spend one-third of their day in front of a screen", The New Daily, 2018. [Online]. Available: https://thenewdaily.com.au/life/wellbeing/2017/04/19/australians-screen-sleep-blue-light/. [Accessed: 27- Aug- 2018].
-
-[6]K. González, J. Fuentes and J. Márquez, "Physical Inactivity, Sedentary Behavior and Chronic Diseases", Korean Journal of Family Medicine, vol. 38, no. 3, p. 111, 2017.
-
-[7]N. Owen, P. Sparling, G. Healy, D. Dunstan and C. Matthews, "Sedentary Behavior: Emerging Evidence for a New Health Risk", Mayo Clinic Proceedings, vol. 85, no. 12, pp. 1138-1141, 2010.
-
-[8]"About - BeUpstanding", Beupstanding.com.au, 2018. [Online]. Available: http://beupstanding.com.au/Home/WhoWeAre. [Accessed: 01- Sep- 2018].	
-
-[9]S. Wendel, Designing for behavior change, 1st ed. O'Reilly Media, 2013.
-
-[10]N. Eyal, Hooked: How to Build Habit-Forming Products. Penguin, 2014.
-
-[11]Cakebread, C. (2017). You're not alone, no one reads terms of service agreements. [online] Business Insider Australia. Available at: 
-
-[12]S., & L. (2013, April 04). The contribution of office work to sedentary behaviour associated risk. Retrieved from https://bmcpublichealth.biomedcentral.com/articles/10.1186/1471-2458-13-296
-
-[13]Ulf et al. (2016, July 27). Does physical activity attenuate, or even eliminate, the detrimental association of sitting time with mortality? A harmonised meta-analysis of data from more than 1 million men and women. Retrieved from https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(16)30370-1/abstract#seccestitle160
-
-[14]Haroon, S. (2016, July 28). One hour of activity needed to offset harmful effects of sitting at a desk. Retrieved from https://www.theguardian.com/lifeandstyle/2016/jul/27/health-risk-one-hour-activity-offset-eight-hours-sitting-desk
-
+[1]"Physical Inactivity in the United States - The State of Obesity", Stateofobesity.org, 2018. [Online]. Available: https://stateofobesity.org/physical-inactivity/. [Accessed: 27- Aug- 2018].  
+[2]"Annual Report 2017", Bhf.org.uk, 2018. [Online]. Available: https://www.bhf.org.uk/informationsupport/publications/policy-documents/annual-report-2017. [Accessed: 27- Aug- 2018].   
+[3]"Australia's health 2018, Chapter highlights - Australian Institute of Health and Welfare", Australian Institute of Health and Welfare, 2018. [Online]. Available: https://www.aihw.gov.au/reports/australias-health/australias-health-2018/contents/chapter-highlights. [Accessed: 26- Aug- 2018].  
+[4]"How Much Time Do People Spend on Their Mobile Phones in 2017?", Hacker Noon, 2018. [Online]. Available: https://hackernoon.com/how-much-time-do-people-spend-on-their-mobile-phones-in-2017-e5f90a0b10a6. [Accessed: 29- Aug- 2018].  
+[5]"Australians spend one-third of their day in front of a screen", The New Daily, 2018. [Online]. Available: https://thenewdaily.com.au/life/wellbeing/2017/04/19/australians-screen-sleep-blue-light/. [Accessed: 27- Aug- 2018].  
+[6]K. González, J. Fuentes and J. Márquez, "Physical Inactivity, Sedentary Behavior and Chronic Diseases", Korean Journal of Family Medicine, vol. 38, no. 3, p. 111, 2017.  
+[7]N. Owen, P. Sparling, G. Healy, D. Dunstan and C. Matthews, "Sedentary Behavior: Emerging Evidence for a New Health Risk", Mayo Clinic Proceedings, vol. 85, no. 12, pp. 1138-1141, 2010.  
+[8]"About - BeUpstanding", Beupstanding.com.au, 2018. [Online]. Available: http://beupstanding.com.au/Home/WhoWeAre. [Accessed: 01- Sep- 2018].	  
+[9]S. Wendel, Designing for behavior change, 1st ed. O'Reilly Media, 2013.  
+[10]N. Eyal, Hooked: How to Build Habit-Forming Products. Penguin, 2014.  
+[11]Cakebread, C. (2017). You're not alone, no one reads terms of service agreements. [online] Business Insider Australia.   
+[12]S., & L. (2013, April 04). The contribution of office work to sedentary behaviour associated risk. Retrieved from https://bmcpublichealth.biomedcentral.com/articles/10.1186/1471-2458-13-296  
+[13]Ulf et al. (2016, July 27). Does physical activity attenuate, or even eliminate, the detrimental association of sitting time with mortality? A harmonised meta-analysis of data from more than 1 million men and women.  Retrieved from https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(16)30370-1/abstract#seccestitle160  
+[14]Haroon, S. (2016, July 28). One hour of activity needed to offset harmful effects of sitting at a desk. Retrieved from https://www.theguardian.com/lifeandstyle/2016/jul/27/health-risk-one-hour-activity-offset-eight-hours-sitting-desk  
 [15]P. Dall, S. Ellis, B. Ellis, P. Grant, A. Colyer, N. Gee, M. Granat and D. Mills, "The influence of dog ownership on objective measures of free-living physical activity and sedentary behaviour in community-dwelling older adults: a longitudinal case-controlled study", BMC Public Health, vol. 17, no. 1, 2017.
-https://www.businessinsider.com.au/deloitte-study-91-percent-agree-terms-of-service-without-reading-2017-11?r=US&IR=T [Accessed 31 Aug. 2018].
+https://www.businessinsider.com.au/deloitte-study-91-percent-agree-terms-of-service-without-reading-2017-11?r=US&IR=T [Accessed 31 Aug. 2018].  
