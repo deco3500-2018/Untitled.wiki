@@ -1,0 +1,29 @@
+# Design process
+In this wiki page, the entire ongoing design process will be documented.
+
+Document structure outline
+* Conference poster & Promotional Material: link to this up front so we see it first;
+* Link to the prototype, and instructions for how to deploy and use it, including any
+login credentials;
+* Summary: what is the problem space and how did you address it?
+* Process: how did you tackle this problem? Use images and extended captions to
+explain the design process and how your ideas evolved. Mention any limitations and
+relevant theory.
+* Include a list of who did what in the project.
+* Aim for no more than 1,000 words plus images. References not included in count.
+Reference in any style, but be consistent.
+
+## Introduction
+### Problem space
+Physical inactivity has been a global health crisis and many people have a sedentary lifestyle. A project of the Trust for America’s Health indicates that around 45% of American adults are not sufficiently active to achieve health benefits in 2016[1]. The British Heart Foundation pointed out that about 20 million adults in the UK are physically inactive in 2017[2]. Such sobering statistics can be also found in the Australian generation, the Australian Health Survey 2011-12 illustrated that 60% of Australian adults did less than the recommended 30 minutes of moderate intensity physical activity per day[3]. One reason for this phenomenon is the technology development, which brings an increasing number of sedentary activities. People are living in the environment which requires prolonged sitting. For example, many jobs need workers to sit at a desk for long days. Most products, including transportation tools, are designed with the target of providing convenience, while this minimises human movement and muscular activity at the same time. Also, people’s willingness of going outside for the entertainment or building social relationship has been decreasing, since there are various ways to kill their spare time, such as watching TV and playing mobile games and they can communicate with friends via the mobile application. Those activities induce people to spend much time in front of a screen. The study conducted by Flurry shows that Americans spend more than 5 hours a day on mobile devices[4]. So Australians did, electronic devices, including computer, mobile phone, and television screens, cost more than one-third of each day[5]. 
+The previous study has identified that both physical inactivity and habitual sedentary behaviour have negative impacts on general health. Non-exercise behaviour expends very little energy and metabolism, blood circulation, immune system, muscle strength would be affected, increasing the risk of central adiposity (larger waist circumference), cardiovascular and all-cause mortality[7]. According to a study published in the Lancet, over 5 million deaths worldwide are attributed to physical inactivity. The World Health Organisation ranks sedentary behaviour among the 10 leading causes of death worldwide. Therefore, this issue deserves us to focus on and the direction of our project is to find a way which can encourage people to do the daily physical activity.
+Given that the number of people who have a sedentary lifestyle has been increasing, some organisations start appealing people for taking a short break from sitting. One example is BeUpstanding, which aims to combat the modern epidemic of too much sitting by creating a dynamic workplace[8]. The researchers change the workplace by using message and some tools to encourage office workers to sit less and move more, but there is one problem with this strategy. Instead of lacking the awareness of sedentary hazard, people are unwilling to get out of their comfort, so the more effective way for this problem would be exploring how to change those people’s behaviour. 
+
+
+### Design opportunity
+Our initial concept is called Cloud Dog where users can raise a dog on their mobile phone. One inspiration for this concept is based on the research which has found that older adults who have a dog walk more than those who do not. We feel this would be a trigger to motivate people to get out of the sedentary lifestyle. The intended users would be those physically inactive young adults spending plenty of time on their mobile phone, but considering time and resources limitation, we narrow down the target audience and just focus on sedentary office workers who have a full-time job and are busy with their work. The time they spent on light or moderate physical activities is typically kept at a low level.
+
+## Design process
+### Background research
+Based on researches we have conducted, xxxxxx is proved to be wrong. (Someone, 2018)
+[Data/analysis/statistics/results/charts] Insert here
