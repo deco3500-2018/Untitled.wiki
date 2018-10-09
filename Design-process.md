@@ -19,7 +19,6 @@ Physical inactivity has been a global health crisis and many people have a seden
 The previous study has identified that both physical inactivity and habitual sedentary behaviour have negative impacts on general health. Non-exercise behaviour expends very little energy and metabolism, blood circulation, immune system, muscle strength would be affected, increasing the risk of central adiposity (larger waist circumference), cardiovascular and all-cause mortality[7]. According to a study published in the Lancet, over 5 million deaths worldwide are attributed to physical inactivity. The World Health Organisation ranks sedentary behaviour among the 10 leading causes of death worldwide. Therefore, this issue deserves us to focus on and the direction of our project is to find a way which can encourage people to do the daily physical activity.
 Given that the number of people who have a sedentary lifestyle has been increasing, some organisations start appealing people for taking a short break from sitting. One example is BeUpstanding, which aims to combat the modern epidemic of too much sitting by creating a dynamic workplace[8]. The researchers change the workplace by using message and some tools to encourage office workers to sit less and move more, but there is one problem with this strategy. Instead of lacking the awareness of sedentary hazard, people are unwilling to get out of their comfort, so the more effective way for this problem would be exploring how to change those people’s behaviour. 
 
-
 ### Design opportunity
 Our initial concept is called Cloud Dog where users can raise a dog on their mobile phone. One inspiration for this concept is based on the research which has found that older adults who have a dog walk more than those who do not. We feel this would be a trigger to motivate people to get out of the sedentary lifestyle. The intended users would be those physically inactive young adults spending plenty of time on their mobile phone, but considering time and resources limitation, we narrow down the target audience and just focus on sedentary office workers who have a full-time job and are busy with their work. The time they spent on light or moderate physical activities is typically kept at a low level.
 
@@ -27,3 +26,6 @@ Our initial concept is called Cloud Dog where users can raise a dog on their mob
 ### Background research
 Based on researches we have conducted, xxxxxx is proved to be wrong. (Someone, 2018)
 [Data/analysis/statistics/results/charts] Insert here
+
+### Initial proposal
+The 
