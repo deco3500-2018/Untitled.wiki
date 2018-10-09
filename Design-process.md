@@ -28,4 +28,10 @@ Based on researches we have conducted, xxxxxx is proved to be wrong. (Someone, 2
 [Data/analysis/statistics/results/charts] Insert here
 
 ### Initial proposal
-The 
+In relation to the 
+
+### First user testing - Interviews
+To have a better understand of our intended users and their general needs in relation to health problems caused by living a sedentary lifestyle, we conducted numerous interviews.
+
+Interview scripts
+![](https://imgur.com/2xLnw8u)
