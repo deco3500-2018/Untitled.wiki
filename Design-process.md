@@ -31,9 +31,9 @@ Based on researches we have conducted, xxxxxx is proved to be wrong. (Someone, 2
 In relation to the 
 
 ### First user testing - Interviews
-To have a better understand of our intended users and their general needs in relation to health problems caused by living a sedentary lifestyle, we conducted numerous interviews.
+To have a better understanding of our intended users and their general needs in relation to health problems caused by living a sedentary lifestyle, we conducted numerous interviews.
 
-Interview process
+**Interview process**
 
 Self introduction, project description, ask for permission to interview and record feedback.
 Focus on:
@@ -41,7 +41,7 @@ Focus on:
 * What are people enjoying in spare time
 * Would people be more willing to perform outdoor activities based on things they love
 
-Questions Part
+**Questions Part**
 
 Basic question to know about people’s background information
 (exercise habits - Current outdoor activity details (duration/type/intensity/frequency/location))
@@ -65,3 +65,4 @@ Do you intend to seek for pet videos from online resources? / How do you feel wh
 
 
 Results link :https://docs.google.com/document/d/10CjTmQnVp0ZLVTCvqXnHc6wk5uu-tLTcApXv4h6hqMo/edit?usp=sharing
+
