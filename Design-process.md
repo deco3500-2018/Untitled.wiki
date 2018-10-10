@@ -83,3 +83,7 @@ The application will first ask user to select their desired dog type at preferen
 
 ### Interaction paradigm: Mobile
 Our application is best suited to mobile devices. As mobile phone is the main medium to connect users and their beloved dogs, it is reckoned to have users carrying their mobile phones with them when walking outside.
+
+### UX Evaluation
+
+**Interview loose script**
