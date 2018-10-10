@@ -87,10 +87,19 @@ Our application is best suited to mobile devices. As mobile phone is the main me
 ### UX Evaluation
 
 **Interview loose script**
-Ask users to please think out loud so that you can make more accurate observations
-Ask user for their initial feelings about the application
-Ask “Could you please take a few minutes to explore the application?”
-Ask users to proceed through selecting their preferred initial dog type
-Ask if users want more options for initial dogs or available upon unlocking them with digital currency (convert from exercise)
-Ask users to comment on the home screen
-Ask users to 
+* Ask users to please think out loud so that you can make more accurate observations
+* Ask user for their initial feelings about the application
+* Ask “Could you please take a few minutes to explore the application?”
+* Ask users to proceed through selecting their preferred initial dog type
+* Ask if users want more options for initial dogs or available upon unlocking them with digital currency (convert from exercise)
+* Ask users to comment on the home screen
+* Ask users to activate the "ready-to-go" mode
+* Ask users to perform simple physical movements while have the AR camera on
+* Ask users about their thoughts on the AR interactions
+* Ask user to return to home screen
+* Ask users to view their achievements
+* Ask users to add 1 home decoration
+* Ask users to view their friends' dog home
+* Ask users to switch to the stastistic page and view the exercise report
+* Finally ask users for any concluding feelings about the program or suggestions for
+improvements. 
