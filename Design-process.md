@@ -79,4 +79,7 @@ Interviewees were also asked...
 Design and develop a usable application to be used on mobile devices, which guides users through main screens to access the homepage of the dog home and allow them to explore different part of the user interface by associating playful interactions with their own puppies with reward and accomplishment. Users are required to perform physical movements (i.e. walking) to earn digital currency which closely related to the status of their dog.
 
 ### Description of how the system works
-The application will first ask user to select their desired dog type at preference. Dog options are not all available to users as they need to earn active points to unlock them. Users are ought to 
+The application will first ask user to select their desired dog type at preference. Dog options are not all available to users as they need to earn active points to unlock them. Users are able to navigate to some minor functions via accessing the hamburger menu such as decoration of the main page and user profile. A switch between homepage and AR camera is available upon clicking so users can activate the "exercise mode" when they are out for a walk to earn points (which can be converted to digital currency). To ensure that the exercise goals are met, the dog will have its own mood that would tell the user they'd like to play outside. This will allow users to build proper behaviours over time. 
+
+### Interaction paradigm: Mobile
+Our application is best suited to mobile devices. As mobile phone is the main medium to connect users and their beloved dogs, it is reckoned to have users carrying their mobile phones with them when walking outside.
