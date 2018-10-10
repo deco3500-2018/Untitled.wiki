@@ -87,3 +87,10 @@ Our application is best suited to mobile devices. As mobile phone is the main me
 ### UX Evaluation
 
 **Interview loose script**
+Ask users to please think out loud so that you can make more accurate observations
+Ask user for their initial feelings about the application
+Ask “Could you please take a few minutes to explore the application?”
+Ask users to proceed through selecting their preferred initial dog type
+Ask if users want more options for initial dogs or available upon unlocking them with digital currency (convert from exercise)
+Ask users to comment on the home screen
+Ask users to 
