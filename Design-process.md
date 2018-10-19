@@ -65,36 +65,15 @@ Do you intend to seek for pet videos from online resources? / How do you feel wh
 
 Results link :https://docs.google.com/document/d/10CjTmQnVp0ZLVTCvqXnHc6wk5uu-tLTcApXv4h6hqMo/edit?usp=sharing
 
-### First user testing results analysation
-The information gathered from the interviews provided useful and constructive feedback and put us at a whole new perspective to look upon our project.
+## Interface Design & Digital Prototype Testing
+Integrating the user testing results gathered regarding the low-fidelity prototype, we refined the conceptual model, designed the initial user interface and framed a testing plan so that we can iterate the design process to design a better user experience.
 
-Beginning with the the general information of the participants, results show a majority of interviewees were office workers and that gender distribution was roughly equal. As our team has chosen to target specifically sedentary workers, this interview data is highly valuable.
+### The UI design
+This initial user interface visualize all the main functions featuring a homepage, a store menu, a hamburger menu, a statistic (report) page, an ongoing exercise indicator page and a switch for enabling the AR function.
 
-Interviewees were also asked...
+### The prototype
+After we finalized the visual designs of the application and expected functions it contains based on previous user research, we built the first prototype using Unity. The prototype allowed user to interact with the interface including viewing personal statistics (report page), accessing store menu, accessing the core functions in the hamburger menu (i.e. achievements, friends) and the exercise indication animation. For minor functions such as login and about, were not implemented for testing.
 
-## Second user testing - Conceptual model
-### Problem statement
-Design and develop a usable application to be used on mobile devices, which guides users through main screens to access the homepage of the dog home and allow them to explore different part of the user interface by associating playful interactions with their own puppies with reward and accomplishment. Users are required to perform physical movements (i.e. walking) to earn digital currency which closely related to the status of their dog.
-
-### Description of how the system works
-The application will first ask user to select their desired dog type at preference. Dog options are not all available to users as they need to earn active points to unlock them. Users are able to navigate to some minor functions via accessing the hamburger menu such as decoration of the main page and user profile. A switch between homepage and AR camera is available upon clicking so users can activate the "exercise mode" when they are out for a walk to earn points (which can be converted to digital currency). To ensure that the exercise goals are met, the dog will have its own mood that would tell the user they'd like to play outside. This will allow users to build proper behaviours over time. 
-
-### Interaction paradigm: Mobile
-Our application is best suited to mobile devices. As mobile phone is the main medium to connect users and their beloved dogs, it is reckoned to have users carrying their mobile phones with them when walking outside.
-
-### UX Evaluation
-
-**Interview loose script**
-* Ask users to please think out loud so that you can make more accurate observations
-* Ask user for their initial feelings about the application
-* Ask “Could you please take a few minutes to explore the application?”
-* Ask users to proceed through selecting their preferred initial dog type
-* Ask if users want more options for initial dogs or available upon unlocking them with digital currency (convert from exercise)
-* Ask users to comment on the home screen
-* Ask users to view their achievements
-* Ask users to add 1 home decoration
-* Ask users to view their friends' dog home
-* Ask users to switch to the stastistic page and view the exercise report
-* Ask user to return to home screen
-* Finally ask users for any concluding feelings about the program or suggestions for
-improvements. 
+### UX evaluation - Rigorous Empirical UX Evaluation
+#### Summary
+During the design process, a rigorous empirical UX evaluation was used. A comprehensive UX evaluation plan was created including an application scope setup and a task-driven UX inspection. Detailed tasks were prepared for participants in relation to the corresponding UX goals we set, which evaluated the usefulness of the prototype. Rapid evaluation method was used and qualitative user performance data was collected. The think-aloud technique was also used during the evaluation so the participant’s thoughts, expectations and perspective of the task can be known.Other additional evidence such as critical incidents occurred during the task performance were recorded. In terms of participants selection, we invited and interviewed some 4 workers that were believed to be sedentary (sit an average of 8 hours a day). Detailed UX evaluation process see xxxxxxxxxxx (link)
