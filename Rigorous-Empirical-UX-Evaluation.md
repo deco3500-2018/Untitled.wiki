@@ -3,7 +3,7 @@
 The goals of this UX evaluation are to test the UI aspect of our first prototype - its usefulness to be more precise, and obtain valuable real user feedback. 
 
 ## Intended users
-As the target audience of application AR Dog aims at improving the health of mature individuals that live a sedentary life style, so office workers, were chosen to be the preferred participants. In terms of sample size, we aimed at interviewing 3 non-relevant individuals in the field. An informed consent form will be provided to make sure we are authorized to take notes and record participant's behaviours.
+As the target audience of application AR Dog aims at improving the health of mature individuals that live a sedentary life style, so office workers, were chosen to be the preferred participants. In terms of sample size, we aimed at interviewing 4 office workers in the field. An informed consent form will be provided to make sure we are authorized to take notes and record participant's behaviours.
 
 ## Evaluation plan
 ### Overview 
@@ -35,3 +35,11 @@ During the testing, the interviewers would also seek for subtle body movement si
 
 ### Follow-up survey
 After the task-driven testing, participants were also asked to fill up a survey to talk about their feelings on the prototype and the aspects they would like to provide suggestions on. The survey questions were listed as following:
+1. What is your gender?
+2. How many hours do you sit a day?
+3. From 1 to 5, how much would you rate the overall user interface design?
+4. From 1 to 5, to what extent do you like the visual elements design (such as decorations, dog models)?
+5. Did you encounter any difficulty excuting the provided tasks?
+6. Which function(s) did you find hard to navigate to and use?
+7. Do you have any advice for the prototype?
+
