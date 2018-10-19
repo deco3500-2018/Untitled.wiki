@@ -30,3 +30,8 @@ Before the testing, facilitators would introduce the application and its purpose
 |Proceed to the achievements page located in the hamburger menu|Performed a few steps to reach the friends function page with absolutely no clicking around|
 |Return to the homepage|Smooth screen switching. Fast and direct approach to the homepage with only 1 or 2 clicks|
 |Trigger/activate the exercise indication animation|Allocate and proceed to the exercise indication function without assumtion. The trigger button design successfully convey its use|
+
+During the testing, the interviewers would also seek for subtle body movement signals such as a head shaking, or a slight shrugging of the shoulders and record these behaviours and note the corresponding task they were on.
+
+### Follow-up survey
+After the task-driven testing, participants were also asked to fill up a survey to talk about their feelings on the prototype and the aspects they would like to provide suggestions on. The survey questions were listed as following:
