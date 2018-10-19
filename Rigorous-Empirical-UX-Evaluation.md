@@ -43,3 +43,5 @@ After the task-driven testing, participants were also asked to fill up a survey 
 6. Which function(s) did you find hard to navigate to and use?
 7. Do you have any advice for the prototype?
 
+# Rigorous Empirical UX Evaluation: Analysis
+The user testings were carried out successfully and we received many valuable 
