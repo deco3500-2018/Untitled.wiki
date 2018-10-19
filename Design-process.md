@@ -88,6 +88,7 @@ During the design process, a rigorous empirical UX evaluation was used. A compre
 |Trigger/activate the exercise indication animation|Allocate and proceed to the exercise indication function without assumtion. The trigger button design successfully convey its use|
 
 _Table 4.1_
-Rapid evaluation method was used and qualitative user performance data was collected. The think-aloud technique was also used during the evaluation so the participant’s thoughts, expectations and perspective of the task can be known.Other additional evidence such as critical incidents occurred during the task performance were recorded. In terms of participants selection, we invited and interviewed some 4 workers that were believed to be sedentary (sit an average of 8 hours a day). Detailed UX evaluation process see [Rigrous Empirical UX Evaluation](https://github.com/deco3500-2018/Untitled/wiki/Rigorous-Empirical-UX-Evaluation#rigorous-empirical-ux-evaluation-preparation).
+
+Rapid evaluation method was used and qualitative user performance data was collected. The think-aloud technique was also used during the evaluation so the participant’s thoughts, expectations and perspective of the task can be known.Other additional evidence such as critical incidents occurred during the task performance were recorded. In terms of participants selection, we invited and interviewed some 4 office workers that were believed to be sedentary (sit an average of 8 hours a day). Detailed UX evaluation process see [Rigrous Empirical UX Evaluation](https://github.com/deco3500-2018/Untitled/wiki/Rigorous-Empirical-UX-Evaluation#rigorous-empirical-ux-evaluation-preparation).
 
 ### UX evaluation
