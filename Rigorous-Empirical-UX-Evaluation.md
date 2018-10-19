@@ -3,7 +3,7 @@
 The goals of this UX evaluation are to test the UI aspect of our first prototype - its usefulness to be more precise, and obtain valuable real user feedback. 
 
 ## Intended users
-As the target audience of application AR Dog aims at improving the health of mature individuals that live a sedentary life style, so office workers, were chosen to be the preferred participants. In terms of sample size, we aimed at interviewing 3 non-relevant individuals in the field. A consent form will be provided to make sure we are authorized to take notes and record participant's behaviours.
+As the target audience of application AR Dog aims at improving the health of mature individuals that live a sedentary life style, so office workers, were chosen to be the preferred participants. In terms of sample size, we aimed at interviewing 3 non-relevant individuals in the field. An informed consent form will be provided to make sure we are authorized to take notes and record participant's behaviours.
 
 ## Evaluation plan
 ### Overview 
@@ -24,4 +24,6 @@ Before the testing, facilitators would introduce the application and its purpose
 
 |Tasks|Corresponding UX Goals|
 |---|---|
-|dajiba|dajiba|
+|Proceed to the exercise statistics page|Fast and easy user experience for switching between homepage and report page without hesitation and sense of uncertainty|
+|Proceed to the store menu and purchase 1 decoration|Allocate the store function at ease, no assumption made. Low error rate for purchasing decoration for the dog home|
+|Open the 
