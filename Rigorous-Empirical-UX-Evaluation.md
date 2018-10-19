@@ -28,5 +28,5 @@ Before the testing, facilitators would introduce the application and its purpose
 |Proceed to the store menu and purchase 1 decoration|Allocate the store function at ease, no assumption made. Low error rate for purchasing decoration for the dog home|
 |Proceed to the friends page located in the hamburger menu|Performed a few steps to reach the friends function page with absolutely no clicking around|
 |Proceed to the achievements page located in the hamburger menu|Performed a few steps to reach the friends function page with absolutely no clicking around|
-|Return to the homepage|Fast and direct approach to the homepage with only 1 or 2 clicks|
-|Trigger/activate the exercise indication animation|Allocate and proceed to the exercise indication function without assumtion|
+|Return to the homepage|Smooth screen switching. Fast and direct approach to the homepage with only 1 or 2 clicks|
+|Trigger/activate the exercise indication animation|Allocate and proceed to the exercise indication function without assumtion. The trigger button design successfully convey its use|
