@@ -21,5 +21,7 @@ As members of Untitled were not capable to come up a plan interviewing each part
 
 ### Task-driven UX inspection
 Before the testing, facilitators would introduce the application and its purpose to the participants. Given the nature of this testing, no tutorial and executor guidance will be provided throughout the process. Participants would be asked to follow the think-aloud technique, which required them to speak out their feelings and thoughts in relation to every move they performed and the interviewer (qualitative data collectors) will record the process including critical incidents (for instance failed to return to the previous page would be counted as a critical incidents).
+
 |Tasks|Corresponding UX Goals|
-}
+|---|---|
+|dajiba|dajiba|
