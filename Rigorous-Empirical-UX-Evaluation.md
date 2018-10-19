@@ -16,7 +16,10 @@ All aesthetics of the user interface design, including the colour scheme, fonts,
 #### Interaction
 Viewing personal statistics (report page), accessing store menu, accessing the core functions in the hamburger menu (i.e. achievements, friends) and the exercise indication animation.
 
-## Team roles
+### Team roles
 As members of Untitled were not capable to come up a plan interviewing each participant together, we managed to run the testing individually. During the process, each member would be the facilitator and qualitative data collectors at the same time.
 
-## Task-driven UX inspection
+### Task-driven UX inspection
+Before the testing, facilitators would introduce the application and its purpose to the participants. Given the nature of this testing, no tutorial and executor guidance will be provided throughout the process. Participants would be asked to follow the think-aloud technique, which required them to speak out their feelings and thoughts in relation to every move they performed and the interviewer (qualitative data collectors) will record the process including critical incidents (for instance failed to return to the previous page would be counted as a critical incidents).
+|Tasks|Corresponding UX Goals|
+}
