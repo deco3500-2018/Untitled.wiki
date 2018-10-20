@@ -82,6 +82,7 @@ During the design process, a rigorous empirical UX evaluation was used. A compre
 |Tasks|Corresponding UX Goals|
 |---|---|
 |Proceed to the exercise statistics page|Fast and easy user experience for switching between homepage and report page without hesitation and sense of uncertainty|
+|Proceed to the store menu|Allocate the store function at ease, no assumption made.|
 |Increase dog's happiness|Figure out the way to increase dog's happiness (buying toy) without assumptions. Low error rate for purchasing the correct item|
 |Increase dog's health|Figure out the way to increase dog's health without assumptions (buying food). Low error rate for purchasing the correct item|
 |Increase dog's health and happiness simultaneously|Figure out the way to increase dog's happiness and health at the same time (buying snack) without assumptions. Low error rate for purchasing the correct item|
