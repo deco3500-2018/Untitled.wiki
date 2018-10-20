@@ -14,7 +14,7 @@ As per mentioned above, this evaluation mainly focus on the UI aspect of the pro
 All aesthetics of the user interface design, including the colour scheme, fonts, page layout, icons and visual elements.
 
 #### Interaction
-Viewing personal statistics (report page), accessing store menu, accessing the core functions in the hamburger menu (i.e. achievements, friends) and the exercise indication animation.
+Viewing personal statistics (report page), accessing store menu, accessing the core functions in the hamburger menu (i.e. achievements, friends) and the exercise indication animation. Increasing dog's happiness through purchasing shop items such as toys and snacks.
 
 ### Team roles
 As members of Untitled were not capable to come up a plan interviewing each participant together, we managed to run the testing individually. During the process, each member would be the facilitator and qualitative data collectors at the same time.
@@ -25,7 +25,10 @@ Before the testing, facilitators would introduce the application and its purpose
 |Tasks|Corresponding UX Goals|
 |---|---|
 |Proceed to the exercise statistics page|Fast and easy user experience for switching between homepage and report page without hesitation and sense of uncertainty|
-|Proceed to the store menu and purchase 1 decoration|Allocate the store function at ease, no assumption made. Low error rate for purchasing decoration for the dog home|
+|Proceed to the store menu|Allocate the store function at ease, no assumption made.|
+|Improve dog's happiness|Figure out the way to increase dog's happiness (buying toy) without assumptions. Low error rate for purchasing the correct item|
+|Increase dog's health|Figure out the way to increase dog's health without assumptions (buying food). Low error rate for purchasing the correct item|
+|Increase dog's health and happiness simultaneously|Figure out the way to increase dog's happiness and health at the same time (buying snack) without assumptions. Low error rate for purchasing the correct item|
 |Proceed to the friends page located in the hamburger menu|Performed a few steps to reach the friends function page with absolutely no clicking around|
 |Proceed to the achievements page located in the hamburger menu|Performed a few steps to reach the friends function page with absolutely no clicking around|
 |Return to the homepage|Smooth screen switching. Fast and direct approach to the homepage with only 1 or 2 clicks|
