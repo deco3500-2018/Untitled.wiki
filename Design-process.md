@@ -71,6 +71,7 @@ Integrating the user testing results gathered regarding the low-fidelity prototy
 ### The UI design
 This initial user interface visualize all the main functions featuring a homepage, a store menu, a hamburger menu, a statistic (report) page, an ongoing exercise indicator page and a switch for enabling the AR function.
 
+![]([img]https://i.imgur.com/tMgn7yS.png[/img])
 ### The prototype
 After we finalized the visual designs of the application and expected functions it contains based on previous user research, we built the first prototype using Unity. The prototype allowed user to interact with the interface including viewing personal statistics (report page), accessing store menu, accessing the core functions in the hamburger menu (i.e. achievements, friends) and the exercise indication animation. For minor functions such as login and about, were not implemented for testing.
 
@@ -89,6 +90,6 @@ During the design process, a rigorous empirical UX evaluation was used. A compre
 
 _Table 4.1_
 
-Rapid evaluation method was used and qualitative user performance data was collected. The think-aloud technique was also used during the evaluation so the participant’s thoughts, expectations and perspective of the task can be known.Other additional evidence such as critical incidents occurred during the task performance were recorded. In terms of participants selection, we invited and interviewed some 4 office workers that were believed to be sedentary (sit an average of 8 hours a day). Detailed UX evaluation process see [Rigorous Empirical UX Evaluation](https://github.com/deco3500-2018/Untitled/wiki/Rigorous-Empirical-UX-Evaluation#rigorous-empirical-ux-evaluation-preparation).
+Rapid evaluation method was used and qualitative user performance data was collected. The think-aloud technique was also used during the evaluation so the participant’s thoughts, expectations and perspective of the task can be known. Other additional evidence such as critical incidents occurred during the task performance were recorded. In terms of participants selection, we invited and interviewed 4 office workers that were believed to be sedentary (sit an average of 8 hours a day). Detailed UX evaluation process see [Rigorous Empirical UX Evaluation](https://github.com/deco3500-2018/Untitled/wiki/Rigorous-Empirical-UX-Evaluation#rigorous-empirical-ux-evaluation-preparation).
 
 ### UX evaluation
