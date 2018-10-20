@@ -56,8 +56,8 @@ During the testing process, all the qualitative data recorders documented critic
 ||**Immediate intention:** Participant tried to open the hamburger menu to access the store function|
 ||**More detailed problem description:** Participant was supposed to click on the side button located at the right of the screen to access the store menu. Instead, participant clicked on the shelf and the hamburger menu later on|
 ||**Designer knowledge and potential solutions:** The side store button might be misleading as it did not contain any information that could indicate its use. A potential solution would be increasing the size of the button and add a icon to it (e.g. a store icon) to make it more understandable for users|
-|**UPI2:**Participants were confused to increase dog’s health and happiness|**Problem statement:**Participants made multiple attempts to increase dog’s health and happiness but ended up seeking for help.|
-||**User goals and task information:**Participant was asked to increase dog’s health and happiness level without further guidance.|
-||**Immediate intention:**participant kept clicking on the dog tried to play with it using gestures.|
-||**More detailed problem description:**Participant was supposed to open the store menu and purchase certain items to improve dog’s status. Instead, participant tried to play with the dog in the homepage with gestures|
-||**Designer knowledge and potential solutions:**The prototype didn’t provide enough information on how to improve dog’s status. Relevant tutorial was not given as well so the participant might be confused. A potential solution could be adding tutorials of how to improve dog’s health and happiness first time they open the app.|
+|**UPI2:** Participants were confused to increase dog’s health and happiness|**Problem statement:** Participants made multiple attempts to increase dog’s health and happiness but ended up seeking for help.|
+||**User goals and task information:** Participant was asked to increase dog’s health and happiness level without further guidance.|
+||**Immediate intention:** participant kept clicking on the dog tried to play with it using gestures.|
+||**More detailed problem description:** Participant was supposed to open the store menu and purchase certain items to improve dog’s status. Instead, participant tried to play with the dog in the homepage with gestures|
+||**Designer knowledge and potential solutions:** The prototype didn’t provide enough information on how to improve dog’s status. Relevant tutorial was not given as well so the participant might be confused. A potential solution could be adding tutorials of how to improve dog’s health and happiness first time they open the app.|
