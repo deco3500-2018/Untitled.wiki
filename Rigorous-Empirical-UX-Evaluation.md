@@ -44,4 +44,12 @@ After the task-driven testing, participants were also asked to fill up a survey 
 7. Do you have any advice for the prototype?
 
 # Rigorous Empirical UX Evaluation: Analysis
-The user testings were carried out successfully and we received many valuable 
+During the testing process, all the qualitative data recorders documented critical incidents that occurred in the observation. All the incidents were grouped into corresponding UX problem instances (UPIs) for further improvements.
+
+|UX problem instances (UPIs)|Problem records|
+|---|---|
+|**UPI1:** Participants found it hard to find the store function|**Problem statement:**  asdadasdadasd
+||**User goals and task information:**   Participant was asked to proceed to the store menu and purchase 1 decoration for the dog home. In terms of UX goals we aimed at low error rate|
+||**Immediate intention:** Participant tried to open the hamburger menu to access the store function|
+||**More detailed problem description:** Participant was supposed to click on the side button located at the right of the screen to access the store menu. Instead, participant clicked on the shelf and the hamburger menu later on|
+||**Designer knowledge and potential solutions:** The side store button might be misleading as it did not contain any information that could indicate its use. A potential solution would be increasing the size of the button and add a icon to it (e.g. a store icon) to make it more understandable for users|
