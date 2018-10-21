@@ -69,7 +69,7 @@ Results link :https://docs.google.com/document/d/10CjTmQnVp0ZLVTCvqXnHc6wk5uu-tL
 Integrating the user testing results gathered regarding the low-fidelity prototype, we refined the conceptual model, designed the initial user interface and framed a testing plan so that we can iterate the design process to design a better user experience.
 
 ### The UI design
-This initial user interface visualize all the main functions featuring a homepage, a store menu, a hamburger menu, a statistic (report) page, an ongoing exercise indicator page and a switch for enabling the AR function.
+This initial user interface visualize all the main functions featuring a homepage, a store menu, a hamburger menu, a statistic (report) page, an ongoing exercise indication page and a switch for enabling the AR function.
 
 ![]([img]https://i.imgur.com/tMgn7yS.png[/img])
 ### The prototype
