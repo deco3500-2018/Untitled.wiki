@@ -71,7 +71,6 @@ Integrating the user testing results gathered regarding the low-fidelity prototy
 ### The UI design
 This initial user interface visualize all the main functions featuring a homepage, a store menu, a hamburger menu, a statistic (report) page, an ongoing exercise indication page and a switch for enabling the AR function.
 
-![]([img]https://i.imgur.com/tMgn7yS.png[/img])
 ### The prototype
 After we finalized the visual designs of the application and expected functions it contains based on previous user research, we built the first prototype using Unity. The prototype allowed user to interact with the interface including viewing personal statistics (report page), accessing store menu, purchasing different store items to increase health and happiness, accessing the core functions in the hamburger menu (i.e. achievements, friends) and the exercise indication animation. For minor functions such as login and about, were not implemented for testing.
 
@@ -86,10 +85,11 @@ During the design process, a rigorous empirical UX evaluation was used. A compre
 |Increase dog's happiness|Figure out the way to increase dog's happiness (buying toy) without assumptions. Low error rate for purchasing the correct item|
 |Increase dog's health|Figure out the way to increase dog's health without assumptions (buying food). Low error rate for purchasing the correct item|
 |Increase dog's health and happiness simultaneously|Figure out the way to increase dog's happiness and health at the same time (buying snack) without assumptions. Low error rate for purchasing the correct item|
-|Proceed to the friends page located in the hamburger menu|Performed a few steps to reach the friends function page with absolutely no clicking around|
-|Proceed to the achievements page located in the hamburger menu|Performed a few steps to reach the friends function page with absolutely no clicking around|
+|Send friend a text message|Performed a few steps to reach the friends function page with absolutely no clicking around. No guessing about how to text a friend|
+|Proceed to the achievements page|Performed a few steps to reach the friends function page with absolutely no clicking around|
 |Return to the homepage|Smooth screen switching. Fast and direct approach to the homepage with only 1 or 2 clicks|
-|Trigger/activate the exercise indication animation|Allocate and proceed to the exercise indication function without assumtion. The trigger button design successfully convey its use|
+|Rename the dog|Allocate the dog's profile fastly. Find the correct button to reset dog's preferred name with low error rate|
+|Set an exercise goal|Allocate the correct destination with low error rate|
 
 _Table 4.1_
 
