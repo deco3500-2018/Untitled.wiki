@@ -20,15 +20,10 @@ Reference in any style, but be consistent.
 ### Design opportunity
 Our initial concept is called Cloud Dog where users can raise a dog on their mobile phone. One inspiration for this concept is based on the research which has found that older adults who have a dog walk more than those who do not. We feel this would be a trigger to motivate people to get out of the sedentary lifestyle. The intended users would be those physically inactive young adults spending plenty of time on their mobile phone, but considering time and resources limitation, we narrow down the target audience and just focus on sedentary office workers who have a full-time job and are busy with their work. The time they spent on light or moderate physical activities is typically kept at a low level.
 
+### Approach
+
+
 ## Design process
-### Background research
-Based on researches we have conducted, xxxxxx is proved to be wrong. (Someone, 2018)
-
-[Data/analysis/statistics/results/charts] Insert here
-
-### Initial proposal
-In relation to the...
-
 ### First user testing - Interviews
 To have a better understanding of our intended users and their general needs in relation to health problems caused by living a sedentary lifestyle, we conducted numerous interviews.
 
