@@ -56,7 +56,7 @@ There are 6 participants in total taking part in the testing. By combining the o
 Integrating the user testing results gathered regarding the low-fidelity prototype, we refined the conceptual model, designed the initial user interface and framed a testing plan so that we can iterate the design process to design a better user experience.
 
 ### The UI design
-This initial user interface visualize all the main functions featuring a homepage, a store menu, a hamburger menu, a statistic (report) page, an ongoing exercise indication page and a switch for enabling the AR function.
+This initial user interface visualize all the main functions featuring a homepage, a store menu, a statistic (report) page and a hamburger menu which includes "Me', "Achievements" and "Friends". A button of Let's Go was also designed and will be integrated along with the AR function later.
 
 ![](https://github.com/deco3500-2018/Untitled/blob/master/UnityInterface_ScreenShot/home.PNG?raw=true)
 > Homepage
