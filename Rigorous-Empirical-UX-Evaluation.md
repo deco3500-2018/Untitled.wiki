@@ -72,3 +72,18 @@ During the testing process, all the qualitative data recorders documented critic
 ||**Immediate intention:** Participants clicked around the blank space at right after failing to find the return button which is supposed to be in the menu|
 ||**More detailed problem description:** Participant was supposed to return to the homepage when in the menu. However, they couldn't find the return button and after clicking around, the participant seeked for help|
 ||**Designer knowledge and potential solutions:** There must be a omission in the design process that our technician forgot to put an button in the menu. A solution can be adding a return icon on top-right of the menu or make the whole blank space at right available for users to click on and return to homepage|
+
+## Grouping related problems for the prototype
+**Problem 1:** The participant found it hard to allocate the store page; clicked around the homepage and menu to try to find it. In the store page, the participant didn't know which kind of food or toys will increase dog's happiness or health.
+
+**Problem 2:** Participant found it hard to find the daily exercise goal function; they went through many places but still failed to find it. Later, they didn't realize they can use the slider to set up the exercise goal.
+
+**Problem 3:** Participant found it was impossible to return to the homepage via menu. They clicked on literally everywhere on the page but couldn't quit the menu. (The Log out did work but it will sign off user and had to start again from the beggining)
+
+Suggested individual solutions were:
+
+**Problem 1 solution:** Increase the size of the button and add an icon image to make it more understandable for users. Add descriptions of food or toys and their usefulness.
+
+**Problem 2 solution:** Integrate this function to the menu so users can access it without prompting.
+
+**Problem 3 solution:** Add a return button on the top-right of the menu or allow users to click on the entire blank space to the right to return.
