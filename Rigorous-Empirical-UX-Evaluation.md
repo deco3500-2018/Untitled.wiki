@@ -87,3 +87,6 @@ Suggested individual solutions were:
 **Problem 2 solution:** Integrate this function to the menu so users can access it without prompting.
 
 **Problem 3 solution:** Add a return button on the top-right of the menu or allow users to click on the entire blank space to the right to return.
+
+# Summary for rigorous empirical UX evaluation
+To sum up, according to participants' general feedback, the user interface design was engaging and aesthetically pleasing, the entire interaction design was acceptable with minor inadequates. However, with the task-driven UX evaluation, several UX problems were discovered and we have found proper solutions for each of them.
