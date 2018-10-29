@@ -75,7 +75,7 @@ This initial user interface visualize all the main functions featuring a homepag
 After we finalized the visual designs of the application and expected functions it contains based on previous user research, we built the first prototype using Unity. The prototype allowed user to interact with the interface including viewing personal statistics (report page), accessing store menu, purchasing different store items to increase health and happiness, accessing the core functions in the hamburger menu (i.e. achievements, friends) and the exercise indication animation. For minor functions such as login and about, were not implemented for testing.
 
 ### UX evaluation - Rigorous Empirical UX Evaluation
-#### Summary
+#### Overview
 During the design process, a rigorous empirical UX evaluation was used. A comprehensive UX evaluation plan was created including an application scope setup and a task-driven UX inspection. Detailed tasks were prepared for participants in relation to the corresponding UX goals we set, which evaluated the usefulness of the prototype (See Table 4.1). 
 
 |Tasks|Corresponding UX Goals|
