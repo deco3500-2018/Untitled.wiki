@@ -58,41 +58,13 @@ Integrating the user testing results gathered regarding the low-fidelity prototy
 ### The UI design
 This initial user interface visualize all the main functions featuring a homepage, a store menu, a statistic (report) page and a hamburger menu which includes "Me', "Achievements" and "Friends". A button of Let's Go was also designed and will be integrated along with the AR function later.
 
-![](https://github.com/deco3500-2018/Untitled/blob/master/UnityInterface_ScreenShot/home.PNG?raw=true)
-> Homepage
+![](https://github.com/deco3500-2018/Untitled/blob/master/DesignProcessImage/UI1.png?raw=true)
 
-![](https://github.com/deco3500-2018/Untitled/blob/master/UnityInterface_ScreenShot/report.PNG?raw=true)
-> Report/statistics page
+![](https://github.com/deco3500-2018/Untitled/blob/master/DesignProcessImage/UI2.png?raw=true)
 
-![](https://github.com/deco3500-2018/Untitled/blob/master/UnityInterface_ScreenShot/shop.PNG?raw=true)
-> Store
+![](https://github.com/deco3500-2018/Untitled/blob/master/DesignProcessImage/UI3.png?raw=true)
 
-![](https://github.com/deco3500-2018/Untitled/blob/master/UnityInterface_ScreenShot/shopbuff.PNG?raw=true)
-> Item boost
-
-![](https://github.com/deco3500-2018/Untitled/blob/master/UnityInterface_ScreenShot/menu.PNG?raw=true)
-> Menu
-
-![](https://github.com/deco3500-2018/Untitled/blob/master/UnityInterface_ScreenShot/Me.PNG?raw=true)
-> Me
-
-![](https://github.com/deco3500-2018/Untitled/blob/master/UnityInterface_ScreenShot/achieve.PNG?raw=true)
-> Achievments
-
-![](https://github.com/deco3500-2018/Untitled/blob/master/UnityInterface_ScreenShot/friend.PNG?raw=true)
-> Friends
-
-![](https://github.com/deco3500-2018/Untitled/blob/master/UnityInterface_ScreenShot/friendprofile.PNG?raw=true)
-> Friends profile
-
-![](https://github.com/deco3500-2018/Untitled/blob/master/UnityInterface_ScreenShot/chatting.PNG?raw=true)
-> Chat system
-
-![](https://github.com/deco3500-2018/Untitled/blob/master/UnityInterface_ScreenShot/message.PNG?raw=true)
-> Message history
-
-![](https://github.com/deco3500-2018/Untitled/blob/master/UnityInterface_ScreenShot/update.PNG?raw=true)
-> Rename dog
+![](https://github.com/deco3500-2018/Untitled/blob/master/DesignProcessImage/UI4.png?raw=true)
 
 ### The prototype
 After we finalized the visual designs of the application and expected functions it contains based on previous user research, we built the first prototype using Unity. The prototype allowed user to interact with the interface including viewing personal statistics (report page), accessing store menu, purchasing different store items to increase health and happiness, accessing the core functions in the hamburger menu (i.e. achievements, friends) and the exercise indication animation. For minor functions such as login and about, were not implemented for testing.
