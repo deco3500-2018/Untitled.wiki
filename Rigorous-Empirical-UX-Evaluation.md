@@ -47,6 +47,8 @@ After the task-driven testing, participants were also asked to fill up a survey 
 6. Which function(s) did you find hard to navigate to and use?
 7. Do you have any advice for the prototype?
 
+Results image insert here
+
 # Rigorous Empirical UX Evaluation: Analysis
 During the testing process, all the qualitative data recorders documented critical incidents that occurred in the observation. All the incidents were grouped into corresponding UX problem instances (UPIs) for further improvements.
 
