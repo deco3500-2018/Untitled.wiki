@@ -95,4 +95,7 @@ _Table 4.1_
 
 Rapid evaluation method was used and qualitative user performance data was collected. The think-aloud technique was also used during the evaluation so the participant’s thoughts, expectations and perspective of the task can be known. Other additional evidence such as critical incidents occurred during the task performance were recorded. In terms of participants selection, we invited and interviewed 4 office workers that were believed to be sedentary (sit an average of 8 hours a day). Detailed UX evaluation process see [Rigorous Empirical UX Evaluation](https://github.com/deco3500-2018/Untitled/wiki/Rigorous-Empirical-UX-Evaluation#rigorous-empirical-ux-evaluation-preparation).
 
-### UX evaluation
+#### Summary
+To sum up, according to participants' general feedback, the user interface design was engaging and aesthetically pleasing, the entire interaction design was acceptable with minor inadequates. However, with the task-driven UX evaluation, several UX problems were discovered and we have found proper solutions for each of them.
+
+## Future work
