@@ -123,3 +123,8 @@ Rapid evaluation method was used and qualitative user performance data was colle
 To sum up, according to participants' general feedback, the user interface design was engaging and aesthetically pleasing, the entire interaction design was acceptable with minor inadequates. However, with the task-driven UX evaluation, several UX problems were discovered and we have found proper solutions for each of them.
 
 ## Future work
+### Shop System:
+In the final prototype, the user can buy something to enhance the related value of the dog. For example, the user can choose to buy the hotdog to get a red buff which related to dog’s health. But the prototype haven’t test anything about gaining the user. In the future, the prototype will have a parameter of currency, and all the items will have a price. The user can exchange the footstep to currency. After the user buying something, the money will be reduced.
+
+### AR interactions:
+The AR function doesn’t exist enough interactions right now. When the user click the button ‘let’s go’, the scene will be changed to AR. In the future, the prototype will have interactions with shop system. If the users buy hotdog, they can touch the dog, and drag the hotdog to feed it. Also the users can play with the dog with a ball or other toys. And in the future development, the activities between users can be developed. When the users walk with friends at the park, they feel tired and sit down on the chairs, it allows them to use AR to see their dogs play together. And it can increase the happiness parament. 
