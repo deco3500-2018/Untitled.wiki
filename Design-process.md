@@ -52,43 +52,6 @@ There are 6 participants in total taking part in the testing. By combining the o
 * Delete semi-circle button of the homepage
 
 ## Stage 4 (week 11 - week 12)
-### Design process
-### First user testing - Interviews
-To have a better understanding of our intended users and their general needs in relation to health problems caused by living a sedentary lifestyle, we conducted numerous interviews.
-
-**Interview process**
-
-Self introduction, project description, ask for permission to interview and record feedback.
-Focus on:
-* What we want to find out?
-* What are people enjoying in spare time
-* Would people be more willing to perform outdoor activities based on things they love
-
-**Interview questions**
-
-Basic questions to know about people’s background information
-(exercise habits - Current outdoor activity details (duration/type/intensity/frequency/location))
-How many hours do you work everyday?
-Do you keep exercise everyday? 
-Which sports do you most often did?
-What are you thinking when exercising?
-
-(pets preference - to evaluate whether our concept is reasonable)
-If the interviewee raised a pet,
-How long have you been raising pets
-How raising pets influence your life
-
-If the interviewee doesn’t raise a pet,
-To what extent do you like pets, if like, why they doesn’t raise; if not, why they don’t like pet
-
-
-(phone habits - Frequency in using mobile applications, most often used apps, favourite apps)
-How often do you use your mobile phone?
-Do you intend to seek for pet videos from online resources? / How do you feel when you watch the video about pets(e.g dog/cat)
-
-
-Results link :https://docs.google.com/document/d/10CjTmQnVp0ZLVTCvqXnHc6wk5uu-tLTcApXv4h6hqMo/edit?usp=sharing
-
 ## Interface Design & Digital Prototype Testing
 Integrating the user testing results gathered regarding the low-fidelity prototype, we refined the conceptual model, designed the initial user interface and framed a testing plan so that we can iterate the design process to design a better user experience.
 
