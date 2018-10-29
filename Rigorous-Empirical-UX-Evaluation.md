@@ -14,7 +14,7 @@ As per mentioned above, this evaluation mainly focus on the UI aspect of the pro
 All aesthetics of the user interface design, including the colour scheme, fonts, page layout, icons and visual elements.
 
 #### Interaction
-Viewing personal statistics (report page), accessing store menu, accessing the core functions in the hamburger menu (i.e. achievements, friends) and the exercise indication animation. Increasing dog's happiness through purchasing shop items such as toys and snacks.
+Viewing personal statistics (report page), accessing store menu, accessing the core functions in the hamburger menu (i.e. achievements, friends) and profile page which includes renaming function. Increasing dog's happiness through purchasing shop items such as toys and snacks. Setting daily exercise goal.
 
 ### Team roles
 As members of Untitled were not capable to come up a plan interviewing each participant together, we managed to run the testing individually. During the process, each member would be the facilitator and qualitative data collectors at the same time.
@@ -67,3 +67,8 @@ During the testing process, all the qualitative data recorders documented critic
 ||**Immediate intention:** Participants clicked around the homepage, and proceed to the menu tried to find this function|
 ||**More detailed problem description:** Participant was supposed to open the profile and use the slider to set a daily exercise goal. However, participant couldn't allocate this function and clicked around|
 ||**Designer knowledge and potential solutions:** The prototype didn’t provide enough information to indicate where should the user set a goal. Maybe it's because it's built-in in the user profile page hence it's hard to find. A potential solution could be add another page in the menu or add a new icon in the homepage to make it more noticeable.|
+|**UPI4:** Failed to return to the homepage via menu|**Problem statement:** Participant foundi it was impossible to return to the homepage once they opened the hamburger menu|
+||**User goals and task information:** Participant was asked to return to the homepage|
+||**Immediate intention:** Participants clicked around the blank space at right after failing to find the return button which is supposed to be in the menu|
+||**More detailed problem description:** Participant was supposed to return to the homepage when in the menu. However, they couldn't find the return button and after clicking around, the participant seeked for help|
+||**Designer knowledge and potential solutions:** There must be a omission in the design process that our technician forgot to put an button in the menu. A solution can be adding a return icon on top-right of the menu or make the whole blank space at right available for users to click on and return to homepage|
