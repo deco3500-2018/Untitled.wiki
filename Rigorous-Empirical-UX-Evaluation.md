@@ -29,10 +29,11 @@ Before the testing, facilitators would introduce the application and its purpose
 |Increase dog's happiness|Figure out the way to increase dog's happiness (buying toy) without assumptions. Low error rate for purchasing the correct item|
 |Increase dog's health|Figure out the way to increase dog's health without assumptions (buying food). Low error rate for purchasing the correct item|
 |Increase dog's health and happiness simultaneously|Figure out the way to increase dog's happiness and health at the same time (buying snack) without assumptions. Low error rate for purchasing the correct item|
-|Proceed to the friends page located in the hamburger menu|Performed a few steps to reach the friends function page with absolutely no clicking around|
-|Proceed to the achievements page located in the hamburger menu|Performed a few steps to reach the friends function page with absolutely no clicking around|
+|Send friend a text message|Performed a few steps to reach the friends function page with absolutely no clicking around. No guessing about how to text a friend|
+|Proceed to the achievements page|Performed a few steps to reach the friends function page with absolutely no clicking around|
 |Return to the homepage|Smooth screen switching. Fast and direct approach to the homepage with only 1 or 2 clicks|
-|Trigger/activate the exercise indication animation|Allocate and proceed to the exercise indication function without assumtion. The trigger button design successfully convey its use|
+|Rename the dog|Allocate the dog's profile fastly. Find the correct button to reset dog's preferred name with low error rate|
+|Set an exercise goal|Allocate the correct destination with low error rate|
 
 During the testing, the interviewers would also seek for subtle body movement signals such as a head shaking, or a slight shrugging of the shoulders and record these behaviours and note the corresponding task they were on.
 
@@ -61,3 +62,8 @@ During the testing process, all the qualitative data recorders documented critic
 ||**Immediate intention:** participant kept clicking on the dog tried to play with it using gestures.|
 ||**More detailed problem description:** Participant was supposed to open the store menu and purchase certain items to improve dog’s status. Instead, participant tried to play with the dog in the homepage with gestures|
 ||**Designer knowledge and potential solutions:** The prototype didn’t provide enough information on how to improve dog’s status. Relevant tutorial was not given as well so the participant might be confused. A potential solution could be adding tutorials of how to improve dog’s health and happiness first time they open the app.|
+|**UPI3:** Participants were confused to set an exercise goal|**Problem statement:** Participants spent more time than expected to find the exercise goal function and ended up seeking for help.|
+||**User goals and task information:** Participant was asked to set an exercise goal|
+||**Immediate intention:** Participants clicked around the homepage, and proceed to the menu tried to find this function|
+||**More detailed problem description:** Participant was supposed to open the profile and use the slider to set a daily exercise goal. However, participant couldn't allocate this function and clicked around|
+||**Designer knowledge and potential solutions:** The prototype didn’t provide enough information to indicate where should the user set a goal. Maybe it's because it's built-in in the user profile page hence it's hard to find. A potential solution could be add another page in the menu or add a new icon in the homepage to make it more noticeable.|
