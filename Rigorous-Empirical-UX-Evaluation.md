@@ -52,6 +52,8 @@ Results image insert here
 # Rigorous Empirical UX Evaluation: Analysis
 During the testing process, all the qualitative data recorders documented critical incidents that occurred in the observation. All the incidents were grouped into corresponding UX problem instances (UPIs) for further improvements.
 
+![UPI](https://github.com/deco3500-2018/Untitled/blob/master/DesignProcessImage/upigrouping.jpg?raw=true)
+
 |UX problem instances (UPIs)|Problem records|
 |---|---|
 |**UPI1:** Participants found it hard to find the store function|**Problem statement:** Participants failed to proceed to the store page straightforwardly, assumptions and hesitation was noticed via the think-aloud technique and observation.
