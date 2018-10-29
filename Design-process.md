@@ -13,17 +13,46 @@ relevant theory.
 * Aim for no more than 1,000 words plus images. References not included in count.
 Reference in any style, but be consistent.
 
-## Introduction
-### Problem space (Somi)
- 
+## First Stage (week 5 - week 6)
+### Problem space
+Physical inactivity has been a severe phenomenon of nowadays society. The universality and negative impacts make it among the 10 leading causes of death worldwide. According to a study published in the Lancet, over 5 million deaths worldwide are attributed to physical inactivity.  One reason for this phenomenon is the technology development, which brings an increasing number of sedentary activities. People are living in an environment which requires prolonged sitting, especially for office workers which need to sit at a desk for long days. To address this problem, we find the way of sustaining user's motivation to keep up with daily walking by building emotional connection between the user and a virtual dog.The final product would be a mobile fitness application. 
 
 ### Design opportunity
 Our initial concept is called Cloud Dog where users can raise a dog on their mobile phone. One inspiration for this concept is based on the research which has found that older adults who have a dog walk more than those who do not. We feel this would be a trigger to motivate people to get out of the sedentary lifestyle. The intended users would be those physically inactive young adults spending plenty of time on their mobile phone, but considering time and resources limitation, we narrow down the target audience and just focus on sedentary office workers who have a full-time job and are busy with their work. The time they spent on light or moderate physical activities is typically kept at a low level.
 
-### Approach
+The more detail of this stage can be seen in the Project Proposal. Here is the URL link: https://github.com/deco3500-2018/Untitled/wiki/Concept-Proposal---Encouraging-daily-walking
 
+## Second stage ( week 7 - week 8)
+### User research
+Based on the concept, we did eight interviews to check the feasibility of our concept on office workers. We found all of our interviewees have sedentary lifestyle and care about the impacts. Some interviewees try to take more exercises to offset the negative impacts, like jogging. Some take massage to relieve pain. On the other hand, most people are interested in pets but they do not think they will have one in the future due to all kinds of reasons, like accommodation restrictions, family expectation, time limit. According to the interview, we determine the feasibility of our concept, using cloud dog to encourage daily exercises for office workers. 
 
-## Design process
+### Refine concept
+With the inspiration from the user research, we refined our concept. The main function of our application is using pets to encourage daily walking. Each user raises a dog in the application. To raise the dog, they need to walk the dog every day. The steps they walk can be regarded as currency to buy foods, toys or anything they want for their dog. Also, users can add friends to visit others dog or walk the dog together. 
+
+Based on the function, we analyzed the structure of the application. When users open the application, they will come to the homepage. The homepage presents their pets in 2D illustration.  In the bottom of the homepage lie a LETSGO button, which links to the AR model. On top of the homepage, three buttons represent the menu, report, and store. The menu page includes personal detail, achievements friends list and all the setting function. The report page is one of our main pages, it presents the analysis of users exercise data. The store is the page where users can buy supplied for their dog. More details are presents in the following fig.
+
+![](https://github.com/deco3500-2018/Untitled/blob/master/DesignProcessImage/interviewflow.png?raw=true)
+
+## Third stage (week 9 - week 10)
+### Paper Prototype & Testing
+We start to create the paper prototype from week 9 and conduct a user testing in the week 10. The purpose of this testing is to evaluate whether the workflow of this application is designed reasonable,  so we focus on what actions that the user will take and their thoughts when seeing the interface. Here we only design 6 wireframe interfaces[see Figure x] and the rest interfaces will be introduced directly after the user triggers the event.
+
+![](https://github.com/deco3500-2018/Untitled/blob/master/DesignProcessImage/wireframe.png?raw=true)
+
+During the user testing[see Figure x], one team member acts as test conductor, one as prototype manage and two as observers. The test conductor is in charge of guiding the user and introducing the background of the project. The prototype manage is reasonable for changing the paper prototypes as the participant interacts with the interface shown on the paper prototype. The observers will be taking notes throughout the test. We require participants to think aloud in the entire process and interview each of them after the testing.
+
+![](https://github.com/deco3500-2018/Untitled/blob/master/DesignProcessImage/paperprototype.png?raw=true)
+
+There are 6 participants in total taking part in the testing. By combining the observation and interview results, we discover the problems of our design and decide to make following changes:
+* Allow the user use third-party account to login the system
+* Integrating Store and Warehouse into one page
+* Add description of statistics in the report page
+* Add text description or image for the mode change button
+* Allow the user to set their personal walking goal
+* Delete semi-circle button of the homepage
+
+## Stage 4 (week 11 - week 12)
+### Design process
 ### First user testing - Interviews
 To have a better understanding of our intended users and their general needs in relation to health problems caused by living a sedentary lifestyle, we conducted numerous interviews.
 
@@ -94,8 +123,3 @@ Rapid evaluation method was used and qualitative user performance data was colle
 To sum up, according to participants' general feedback, the user interface design was engaging and aesthetically pleasing, the entire interaction design was acceptable with minor inadequates. However, with the task-driven UX evaluation, several UX problems were discovered and we have found proper solutions for each of them.
 
 ## Future work
-### Shop System:
-In the final prototype, the user can buy something to enhance the related value of the dog. For example, the user can choose to buy the hotdog to get a red buff which related to dog’s health. But the prototype haven’t test anything about gaining the user. In the future, the prototype will have a parameter of currency, and all the items will have a price. The user can exchange the footstep to currency. After the user buying something, the money will be reduced.
-
-### AR interactions:
-The AR function doesn’t exist enough interactions right now. When the user click the button ‘let’s go’, the scene will be changed to AR. In the future, the prototype will have interactions with shop system. If the users buy hotdog, they can touch the dog, and drag the hotdog to feed it. Also the users can play with the dog with a ball or other toys. And in the future development, the activities between users can be developed. When the users walk with friends at the park, they feel tired and sit down on the chairs, it allows them to use AR to see their dogs play together. And it can increase the happiness parament. 
