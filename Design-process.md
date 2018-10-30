@@ -120,4 +120,4 @@ The AR function doesn’t exist enough interactions right now. When the user cli
 ## Contributions
 |Name|Role|Contribution|
 |---|---|---|
-|Yuchi Zhang|Prototype developer, UX designer|Developed the AR function of the prototype, planner of the UX evaluation|
+|Yuchi Zhang|Prototype developer, UX designer|Developed the AR function of the prototype. Planner of the UX evaluations. Analyst of the feedback. Contributed in documentation process.|
