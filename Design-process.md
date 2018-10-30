@@ -5,7 +5,8 @@ In this wiki page, the entire ongoing design process will be documented.
 ![](https://github.com/deco3500-2018/Untitled/blob/master/SocialMobilePoster.png?raw=true)
 > Poster
 
-![]()
+![](https://github.com/deco3500-2018/Untitled/blob/master/DesignProcessImage/brochure1.png?raw=true)
+![](https://github.com/deco3500-2018/Untitled/blob/master/DesignProcessImage/brochure2.png?raw=true)
 > Brochure
 
 
