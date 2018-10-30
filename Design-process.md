@@ -67,7 +67,7 @@ This initial user interface visualize all the main functions featuring a homepag
 ![](https://github.com/deco3500-2018/Untitled/blob/master/DesignProcessImage/UI4.png?raw=true)
 
 ### The prototype
-After we finalized the visual designs of the application and expected functions it contains based on previous user research, we built the first prototype using Unity. The prototype allowed user to interact with the interface including viewing personal statistics (report page), accessing store menu, purchasing different store items to increase health and happiness, accessing the core functions in the hamburger menu (i.e. achievements, friends), renaming dog, texting with friends and setting exercise goal. For minor functions such as login and about, were not implemented for testing.
+After we finalized the visual designs of the application and expected functions it contains based on previous user research, we built the first prototype using Unity. The prototype allowed user to interact with the interface including viewing personal statistics (report page), accessing store menu, purchasing different store items to increase health and happiness, accessing the core functions in the hamburger menu (i.e. achievements, friends), renaming dog, texting with friends and setting exercise goal. For minor functions such as login and about, were not implemented for testing. At this stage, only the user interface and functionality will be tested with the interviewees, AR function would be tested in the exhibition but the design process images are still presented here.
 
 Here are some images:
 
