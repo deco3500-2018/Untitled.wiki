@@ -9,19 +9,6 @@ In this wiki page, the entire ongoing design process will be documented.
 ![](https://github.com/deco3500-2018/Untitled/blob/master/DesignProcessImage/brochure2.png?raw=true)
 > Brochure
 
-
-Document structure outline
-* Conference poster & Promotional Material: link to this up front so we see it first;
-* Link to the prototype, and instructions for how to deploy and use it, including any
-login credentials;
-* Summary: what is the problem space and how did you address it?
-* Process: how did you tackle this problem? Use images and extended captions to
-explain the design process and how your ideas evolved. Mention any limitations and
-relevant theory.
-* Include a list of who did what in the project.
-* Aim for no more than 1,000 words plus images. References not included in count.
-Reference in any style, but be consistent.
-
 ## First Stage (week 5 - week 6)
 ### Problem space
 Physical inactivity has been a severe phenomenon of nowadays society. The universality and negative impacts make it among the 10 leading causes of death worldwide. According to a study published in the Lancet, over 5 million deaths worldwide are attributed to physical inactivity.  One reason for this phenomenon is the technology development, which brings an increasing number of sedentary activities. People are living in an environment which requires prolonged sitting, especially for office workers which need to sit at a desk for long days. To address this problem, we find the way of sustaining user's motivation to keep up with daily walking by building emotional connection between the user and a virtual dog.The final product would be a mobile fitness application. 
