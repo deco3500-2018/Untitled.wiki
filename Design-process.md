@@ -116,3 +116,6 @@ In the final prototype, the user can buy something to enhance the related value 
 
 ### AR interactions:
 The AR function doesn’t exist enough interactions right now. When the user click the button ‘let’s go’, the scene will be changed to AR. In the future, the prototype will have interactions with shop system. If the users buy hotdog, they can touch the dog, and drag the hotdog to feed it. Also the users can play with the dog with a ball or other toys. And in the future development, the activities between users can be developed. When the users walk with friends at the park, they feel tired and sit down on the chairs, it allows them to use AR to see their dogs play together. And it can increase the happiness parament. 
+
+## Contributions
+
