@@ -1,8 +1,12 @@
 # Design process
 In this wiki page, the entire ongoing design process will be documented.
 ## Suppotive materials
-[Poster](         Untitled/SocialMobilePoster.png       )
 
+![](https://github.com/deco3500-2018/Untitled/blob/master/SocialMobilePoster.png?raw=true)
+> Poster
+
+![]()
+> Brochure
 
 
 Document structure outline
