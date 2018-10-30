@@ -1,5 +1,9 @@
 # Design process
 In this wiki page, the entire ongoing design process will be documented.
+## Suppotive materials
+[Poster](         Untitled/SocialMobilePoster.png       )
+
+
 
 Document structure outline
 * Conference poster & Promotional Material: link to this up front so we see it first;
