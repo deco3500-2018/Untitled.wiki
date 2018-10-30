@@ -71,13 +71,20 @@ After we finalized the visual designs of the application and expected functions 
 
 Here are some images:
 
-![](https://github.com/deco3500-2018/Untitled/blob/master/DesignProcessImage/testing1.jpg?raw=true)
-> User testing
+![](https://github.com/deco3500-2018/Untitled/blob/master/DesignProcessImage/testing_unity1.png?raw=true)
+> Unity scene
 
-![](https://github.com/deco3500-2018/Untitled/blob/master/DesignProcessImage/testing2.jpg?raw=true)
-> User testing
+![](https://github.com/deco3500-2018/Untitled/blob/master/DesignProcessImage/testing_unity2.png?raw=true)
+> Unity scene
 
+![](https://github.com/deco3500-2018/Untitled/blob/master/DesignProcessImage/testing_unity3.jpg?raw=true)
+> Unity UI design
 
+![](https://github.com/deco3500-2018/Untitled/blob/master/DesignProcessImage/testing_unity4.jpg?raw=true)
+> Vuforia AR prototype
+
+![](https://github.com/deco3500-2018/Untitled/blob/master/DesignProcessImage/testing_unity5.png?raw=true)
+> Vuforia AR projection
 
 ### UX evaluation - Rigorous Empirical UX Evaluation
 #### Overview
