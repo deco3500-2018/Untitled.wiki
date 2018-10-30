@@ -3,7 +3,7 @@
 The goals of this UX evaluation are to test the UI aspect of our first prototype - its usefulness to be more precise, and obtain valuable real user feedback. 
 
 ## Intended users
-As the target audience of application AR Dog aims at improving the health of mature individuals that live a sedentary life style, so office workers, were chosen to be the preferred participants. In terms of sample size, we aimed at interviewing 4 office workers in the field. An informed consent form will be provided to make sure we are authorized to take notes and record participant's behaviours.
+As the target audience of application Let's Go aims at improving the health of mature individuals that live a sedentary life style, so office workers, were chosen to be the preferred participants. In terms of sample size, we aimed at interviewing 4 office workers in the field. An informed consent form will be provided to make sure we are authorized to take notes and record participant's behaviours.
 
 ## Evaluation plan
 ### Overview 
