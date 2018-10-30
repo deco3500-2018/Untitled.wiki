@@ -117,4 +117,6 @@ The AR function doesn’t exist enough interactions right now. When the user cli
 |Name|Role|Contribution|
 |---|---|---|
 |Huiji Fan|Team Leader/Prototype Designer|Responsible for the background research, user research(interviewing 2 people),  the design of project workflow and paper prototype. Planner of the first evaluation and refine the concept.
-|Yuchi Zhang|Prototype developer/UX designer|Developed the AR function of the prototype. Planner of the UX evaluations. Analyst of the feedback collected from evaluations. Contributed in documentation process.|
+|Yuchi Zhang|Prototype developer/UX designer|Developed the AR function of the prototype. Planed, facilitated and executed the UX evaluations. Analyst of the feedback collected from evaluations. Contributed in documentation process.|
+|Yiwei Guo | Version Designer |Responsible for the interface design and evaluation, poster design. Also contribute in user research(interviewing 2 people) and idea forming.|
+|Qi Shao|Prototype developer|Developed the UI and the functionalities of the prototype which was the main part of the prototype using Unity. Wrote up the user guide. Participated in the ongoing documentation|
