@@ -28,7 +28,7 @@ Physical inactivity has been a severe phenomenon of nowadays society. The univer
 ### Design opportunity
 Our initial concept is called Cloud Dog where users can raise a dog on their mobile phone. One inspiration for this concept is based on the research which has found that older adults who have a dog walk more than those who do not. We feel this would be a trigger to motivate people to get out of the sedentary lifestyle. The intended users would be those physically inactive young adults spending plenty of time on their mobile phone, but considering time and resources limitation, we narrow down the target audience and just focus on sedentary office workers who have a full-time job and are busy with their work. The time they spent on light or moderate physical activities is typically kept at a low level.
 
-The more detail of this stage can be seen in the Project Proposal. Here is the URL link: https://github.com/deco3500-2018/Untitled/wiki/Concept-Proposal---Encouraging-daily-walking
+The more detail of this stage can be seen in the [Concept Proposal](https://github.com/deco3500-2018/Untitled/wiki/Concept-Proposal).
 
 ## Second stage ( week 7 - week 8)
 ### User research
